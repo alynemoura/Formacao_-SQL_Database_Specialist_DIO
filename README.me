@@ -1,0 +1,38 @@
+# 🛠️ Modelo EER – Oficina Mecânica
+
+Modelo **Entidade-Relacionamento Estendido (EER)** para banco de dados de uma oficina mecânica, desenvolvido como parte de estudo de modelagem de dados.
+
+## 📋 Sobre o projeto
+
+Este repositório contém o diagrama EER e a documentação do modelo lógico para um sistema de gestão de oficina, contemplando:
+
+- Cadastro de clientes e veículos
+- Formação de equipes de mecânicos
+- Controle de Ordens de Serviço (OS)
+- Registro de serviços (mão-de-obra) e peças utilizadas
+- Relacionamento N:N entre OS e serviços/peças
+
+## 🖼️ Modelo EER
+
+![Diagrama EER da Oficina Mecânica](./modelo-eer-oficina.png)
+
+> O arquivo `modelo-eer-oficina.png` contém o diagrama completo com entidades, atributos, relacionamentos e cardinalidades.
+
+## 📐 Estrutura do modelo
+
+### Entidades principais
+
+| Entidade | Descrição |
+|----------|-------------|
+| `cliente` | Cliente da oficina (dono do veículo) |
+| `veiculo` | Veículo vinculado ao cliente |
+| `equipe` | Grupo de mecânicos |
+| `mecanico` | Profissional com especialidade |
+| `ordem_servico` | Ordem de serviço do veículo |
+| `servico` | Catálogo de serviços (mão-de-obra) |
+| `peca` | Catálogo de peças |
+| `os_servico` | Associação OS ↔ Serviço (N:N) |
+| `os_peca` | Associação OS ↔ Peça (N:N) |
+
+### Relacionamentos (cardinalidades)
+
